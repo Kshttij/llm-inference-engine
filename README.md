@@ -2,7 +2,6 @@
 
 An LLM inference engine for Qwen3-0.6B, built from scratch one optimization at a time.
 
-Writeup: [Building an LLM Inference Engine](https://easonhuang.dev/blog/llm_inference_engine)
 
 Each rung is a git tag, so you can browse the code at any step or diff it against the previous one:
 
